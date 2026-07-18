@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-ivory text-ink antialiased;
+  }
+  ::selection {
+    @apply bg-marigold/30;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-xs tracking-widest2 uppercase text-stone font-medium;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center bg-ink text-ivory px-6 py-3 text-sm tracking-wide uppercase font-medium hover:bg-maroon transition-colors duration-200;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center border border-ink text-ink px-6 py-3 text-sm tracking-wide uppercase font-medium hover:bg-ink hover:text-ivory transition-colors duration-200;
+  }
+  .input-field {
+    @apply w-full border border-stone/40 bg-transparent px-4 py-3 text-sm focus:outline-none focus:border-ink transition-colors;
+  }
+}
